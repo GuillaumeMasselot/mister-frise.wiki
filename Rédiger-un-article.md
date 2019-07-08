@@ -2,7 +2,7 @@
 
 Les articles du site sont rédigés au format [Yaml](https://yaml.org/).
 
-Les bases du Yaml : [https://learnxinyminutes.com/docs/fr-fr/yaml-fr/]
+Les [bases](https://learnxinyminutes.com/docs/fr-fr/yaml-fr/) du Yaml
 
 ## API
 Article :
